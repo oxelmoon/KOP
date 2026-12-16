@@ -11,6 +11,10 @@ npm run dev
 
 Збірка: `npm run build`.
 
+## Cookie та GDPR
+
+Сторінка `/gdpr` показує cookie-попап, спроєктований для сайту [ztu.edu.ua](https://ztu.edu.ua/): необов'язкові cookie вимкнено до згоди, відмовитися так само легко, як погодитися, а вибір можна змінити будь-коли. Перелік cookie описано в [src/config/cookies.js](src/config/cookies.js).
+
 ## Ліцензія
 
 Проєкт поширюється за ліцензією [MIT](LICENSE).

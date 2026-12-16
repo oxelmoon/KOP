@@ -6,6 +6,7 @@ import ResultsTablePage from "./pages/ResultsTablePage/ResultsTablePage";
 import UserProfilePage from "./pages/UserProfilePage/UserProfilePage";
 import GamePage from "./pages/GamePage/GamePage";
 import ResultsPage from "./pages/ResultsPage/ResultsPage";
+import GdprPage from "./pages/GdprPage/GdprPage";
 import NotFoundPage from "./pages/NotFoundPage/NotFoundPage";
 
 // Динамічні маршрути працюють з id гравця: /users/:userId, /users/:userId/game, ...
@@ -23,4 +24,6 @@ export const router = createBrowserRouter([
       { path: "*", element: <NotFoundPage /> },
     ],
   },
+  // Практика з GDPR: окрема сторінка без каркаса гри.
+  { path: "/gdpr", element: <GdprPage /> },
 ]);
