@@ -1,0 +1,7 @@
+├─ MIT: 69
+├─ ISC: 5
+├─ Apache-2.0: 1
+├─ CC-BY-4.0: 1
+├─ BSD-3-Clause: 1
+└─ (MIT OR CC0-1.0): 1
+
