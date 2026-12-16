@@ -15,6 +15,10 @@ npm run dev
 
 Сторінка `/gdpr` показує cookie-попап, спроєктований для сайту [ztu.edu.ua](https://ztu.edu.ua/): необов'язкові cookie вимкнено до згоди, відмовитися так само легко, як погодитися, а вибір можна змінити будь-коли. Перелік cookie описано в [src/config/cookies.js](src/config/cookies.js).
 
+## Сторінка про сертифікацію
+
+`/certification.html` – напрямок розвитку та сертифікація ISTQB CTFL. Сторінка використовує експериментальний [pipeline operator](https://github.com/tc39/proposal-pipeline-operator) (`|>`, Stage 2), який перетворює плагін Babel `@babel/plugin-proposal-pipeline-operator`, підключений у [vite.config.js](vite.config.js).
+
 ## Ліцензія
 
 Проєкт поширюється за ліцензією [MIT](LICENSE).

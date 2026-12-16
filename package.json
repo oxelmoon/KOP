@@ -19,6 +19,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@babel/plugin-proposal-pipeline-operator": "^7.29.17",
     "@vitejs/plugin-react": "^4.3.0",
     "vite": "^6.0.0"
   }

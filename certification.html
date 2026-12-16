@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Савін Євгеній: напрямок розвитку та сертифікація ISTQB CTFL">
+    <title>Савін Євгеній – моя сертифікація</title>
+    <link rel="stylesheet" href="/src/styles/variables.css">
+    <link rel="stylesheet" href="/src/styles/global.css">
+    <link rel="stylesheet" href="/src/certification/style.css">
+    <script type="module" src="/src/certification/main.js"></script>
+  </head>
+  <body>
+    <header class="intro">
+      <h1>Савін Євгеній</h1>
+      <p>Група ІПЗ-23-3, Житомирська політехніка</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Напрямок розвитку</h2>
+        <p>
+          <strong>Тестування програмного забезпечення (QA).</strong> Планую почати з ручного
+          тестування вебзастосунків, а далі перейти до автоматизації тестів на JavaScript.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Сертифікація, яку планую складати</h2>
+        <p>
+          <strong>ISTQB Certified Tester Foundation Level (CTFL) v4.0</strong> – базовий рівень
+          міжнародної сертифікації тестувальників.
+        </p>
+        <dl class="facts">
+          <div>
+            <dt>Питань</dt>
+            <dd>40</dd>
+          </div>
+          <div>
+            <dt>Прохідний бал</dt>
+            <dd>26</dd>
+          </div>
+          <div>
+            <dt>Тривалість</dt>
+            <dd>60 хв</dd>
+          </div>
+        </dl>
+        <p>
+          <a href="https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/">Сторінка сертифікації на сайті ISTQB</a>
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Чому саме ця сертифікація</h2>
+        <ul>
+          <li>
+            <strong>Відповідає напрямку.</strong> Програма охоплює те, з чого починається робота
+            тестувальника: рівні й види тестування, техніки тест-дизайну, роботу з дефектами.
+          </li>
+          <li>
+            <strong>Відкриває наступні рівні.</strong> CTFL є обов'язковою умовою для всіх
+            сертифікацій ISTQB, які вимагають базового рівня.
+          </li>
+          <li>
+            <strong>Має міжнародне визнання.</strong> Термінологію ISTQB використовують у різних країнах,
+            тому знання стануть у пригоді й у міжнародній команді.
+          </li>
+          <li>
+            <strong>Не прив'язана до інструмента.</strong> Сертифікати AWS чи Meta підтверджують
+            знання конкретних технологій, а принципи тестування потрібні в кожному проєкті.
+          </li>
+          <li>
+            <strong>Знання можна одразу застосувати.</strong> Тест-дизайн зручно відпрацьовувати на
+            власних навчальних проєктах, наприклад на грі «Хрестики-нулики».
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Перевірка пробного тесту</h2>
+        <form id="exam-form">
+          <label for="correct">Кількість правильних відповідей (від 0 до 40)</label>
+          <div class="row">
+            <input id="correct" name="correct" type="number" min="0" max="40" required>
+            <button type="submit">Перевірити</button>
+          </div>
+          <output id="exam-result" for="correct"></output>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
